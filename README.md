@@ -10,13 +10,13 @@ An Oracle SQL project exploring equipment sales and hire performance. Built for 
 
 ## Warehouse design
 
-![Sales and hire fact tables connected to time, customer, equipment, staff and other dimensions](assets/warehouse-schema.png)
+![Sales and hire fact tables connected to time, customer, equipment, staff and other dimensions](warehouse-schema.png)
 
 *Original schema from the report, with shared dimensions and snowflaked relationships.*
 
 ## Example result
 
-![Branch sales revenue: Clayton leads Parkville, Chadstone and Toorak](assets/branch-revenue.png)
+![Branch sales revenue: Clayton leads Parkville, Chadstone and Toorak](branch-revenue.png)
 
 *Branch comparison from the poster. Clayton contributed $2.77 million in sales revenue in the case-study data.*
 
